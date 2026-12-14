@@ -1,1 +1,1 @@
-# Moving_Average-vs-Low_Pass_Filter
+This project highlights the differences between a Moving Average (MA) indicator and a low-pass filter. The MA indicator introduces significant lag, and the amount of noise reduction depends on the lookback period. In contrast, a low-pass filter provides more real-time information with less delay, making it more suitable for shorter trading timeframes. Moving averages, on the other hand, are more useful for identifying the general market trend.
